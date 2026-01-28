@@ -10,9 +10,33 @@
 		85F0B69A2F2A654A007718CB /* andersonFlightServices.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = andersonFlightServices.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		85F0B6B22F2A6DB8007718CB /* Exceptions for "andersonFlightServices" folder in "andersonFlightServices" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				prompts/1.md,
+			);
+			target = 85F0B6992F2A654A007718CB /* andersonFlightServices */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		85F0B6B32F2A6DB8007718CB /* Exceptions for "andersonFlightServices" folder in "Compile Sources" phase from "andersonFlightServices" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 85F0B6962F2A654A007718CB /* Sources */;
+			membershipExceptions = (
+				prompts/1.md,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		85F0B69C2F2A654A007718CB /* andersonFlightServices */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				85F0B6B22F2A6DB8007718CB /* Exceptions for "andersonFlightServices" folder in "andersonFlightServices" target */,
+				85F0B6B32F2A6DB8007718CB /* Exceptions for "andersonFlightServices" folder in "Compile Sources" phase from "andersonFlightServices" target */,
+			);
 			path = andersonFlightServices;
 			sourceTree = "<group>";
 		};
